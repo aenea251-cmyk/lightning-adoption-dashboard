@@ -28,7 +28,7 @@
         "lightning_mentions": 0,
         "lnurl_mentions": 0,
         "phoenixd_mentions": 0,
-        "posts_scanned": 517,
+        "posts_scanned": 491,
         "tipjar_wellknown_mentions": 0
       },
       "highlights": [],
@@ -37,7 +37,7 @@
         "endpoint": "https://www.moltbook.com/api/v1/posts",
         "errors": 25,
         "per_page": 50,
-        "unique_posts": 517
+        "unique_posts": 491
       },
       "mode": "api_paginated",
       "rails": {}
@@ -61,5 +61,5 @@
       "rails": {}
     }
   },
-  "updated_at": "2026-11-30T03:12:23.767750Z"
+  "updated_at": "2026-11-30T12:00:36.433173Z"
 }
