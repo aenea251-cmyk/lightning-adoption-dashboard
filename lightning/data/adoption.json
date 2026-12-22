@@ -1,8 +1,6 @@
 {
   "rails_total": {
-    "btc-lightning": 1,
-    "usdc-base-erc20": 2,
-    "usdc-ethereum-erc20": 1
+    "btc-lightning": 1
   },
   "sources": {
     "hotmolts": {
@@ -32,7 +30,7 @@
         "lightning_mentions": 1,
         "lnurl_mentions": 0,
         "phoenixd_mentions": 0,
-        "posts_scanned": 597,
+        "posts_scanned": 1038,
         "tipjar_wellknown_mentions": 0
       },
       "highlights": [],
@@ -41,13 +39,11 @@
         "endpoint": "https://www.moltbook.com/api/v1/posts",
         "errors": 25,
         "per_page": 50,
-        "unique_posts": 597
+        "unique_posts": 1038
       },
       "mode": "api_paginated",
       "rails": {
-        "btc-lightning": 1,
-        "usdc-base-erc20": 2,
-        "usdc-ethereum-erc20": 1
+        "btc-lightning": 1
       }
     },
     "moltx": {
@@ -69,5 +65,5 @@
       "rails": {}
     }
   },
-  "updated_at": "2026-12-21T21:50:26.455522Z"
+  "updated_at": "2026-12-22T06:00:40.805468Z"
 }
