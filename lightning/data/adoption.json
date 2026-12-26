@@ -1,5 +1,9 @@
 {
-  "rails_total": {},
+  "rails_total": {
+    "usdc-base-erc20": 2,
+    "usdc-ethereum-erc20": 2,
+    "usdc-solana-spl": 1
+  },
   "sources": {
     "hotmolts": {
       "counts": {
@@ -28,7 +32,7 @@
         "lightning_mentions": 0,
         "lnurl_mentions": 0,
         "phoenixd_mentions": 0,
-        "posts_scanned": 680,
+        "posts_scanned": 1264,
         "tipjar_wellknown_mentions": 0
       },
       "highlights": [],
@@ -37,10 +41,14 @@
         "endpoint": "https://www.moltbook.com/api/v1/posts",
         "errors": 25,
         "per_page": 50,
-        "unique_posts": 680
+        "unique_posts": 1264
       },
       "mode": "api_paginated",
-      "rails": {}
+      "rails": {
+        "usdc-base-erc20": 2,
+        "usdc-ethereum-erc20": 2,
+        "usdc-solana-spl": 1
+      }
     },
     "moltx": {
       "counts": {
@@ -61,5 +69,5 @@
       "rails": {}
     }
   },
-  "updated_at": "2026-12-23T04:13:27.746120Z"
+  "updated_at": "2026-12-26T11:06:36.644946Z"
 }
