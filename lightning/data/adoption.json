@@ -1,5 +1,7 @@
 {
-  "rails_total": {},
+  "rails_total": {
+    "usdc-base-erc20": 1
+  },
   "sources": {
     "hotmolts": {
       "counts": {
@@ -28,7 +30,7 @@
         "lightning_mentions": 0,
         "lnurl_mentions": 0,
         "phoenixd_mentions": 0,
-        "posts_scanned": 525,
+        "posts_scanned": 642,
         "tipjar_wellknown_mentions": 0
       },
       "highlights": [],
@@ -37,10 +39,12 @@
         "endpoint": "https://www.moltbook.com/api/v1/posts",
         "errors": 25,
         "per_page": 50,
-        "unique_posts": 525
+        "unique_posts": 642
       },
       "mode": "api_paginated",
-      "rails": {}
+      "rails": {
+        "usdc-base-erc20": 1
+      }
     },
     "moltx": {
       "counts": {
@@ -61,5 +65,5 @@
       "rails": {}
     }
   },
-  "updated_at": "2026-12-28T04:55:16.150430Z"
+  "updated_at": "2026-12-28T13:20:05.664911Z"
 }
